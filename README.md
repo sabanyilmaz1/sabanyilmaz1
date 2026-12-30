@@ -1,12 +1,29 @@
-# 💫 About Me:
-Hi !<br><br>My name is Saban Yilmaz, I am an engineering student at the ENSC in Bordeaux, France. My field of study is cognitive sciences, which leads me to conduct computer science projects of different types (AI, web programming, object-oriented programming, ...).<br><br>My main programming languages are C#, Python and JavaScript (React, ReactNative, Node.js). But I am always looking to learn new things and improve my skills.<br><br>I also make mock-ups with Figma, in order to have good skills in UX design and human system interface.
+# Hi, I'm Saban 👋
 
+Full-stack engineer in Paris. I want to deploy AI solutions that change how teams work: start from a business problem, ship fast, measure the gain.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saban.yz/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sabanyilmaz) 
+## What I do
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+- **Now, at Capsens:** rebuilding a startup investment platform with the team, from Rails to React and TypeScript. We also set up an agentic development workflow with Claude Code (skills and conventions).
+- **Before, at Hipto:** an internal CMS (React, Next.js, Node.js, NestJS) that business teams used to create hundreds of landing pages and questionnaires across 10+ industries.
+- **Background:** engineering degree in cognitive engineering from ENSC, Bordeaux INP, where I later taught JavaScript and React.
 
+Most of my professional code lives in private repositories. Here is what I build on my own.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Pixelfoot](https://github.com/sabanyilmaz1/pixelfoot) | Turns real football goals into retro pixel-art replays. Runs locally, no API key needed. | Python |
+| [My Dev Library](https://github.com/sabanyilmaz1/my-dev-library) ([demo](https://my-dev-library.vercel.app)) | Bookmark manager for developers, with AI-generated titles, descriptions and tags. | Next.js, PostgreSQL, Prisma, Gemini |
+
+## Tools
+
+- **Front-end:** TypeScript, React, Next.js, React Router, TanStack Query, React Native
+- **Back-end and data:** Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, Redis
+- **AI:** Claude Code, Claude API, agentic development
+- **Learning now:** RAG, agents and evals in Python
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sabanyilmaz/)
